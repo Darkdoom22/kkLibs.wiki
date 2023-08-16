@@ -17,3 +17,5 @@ void SetNameTableColor(uint32_t tableIndex, const sol::table& rgb); //{r=255,g=2
 PlayerInfo GetPlayerInfo();
 const char* XiStrGet(tableIndex, stringIndex);
 ```
+
+This is the core class available to lua.
