@@ -12,7 +12,7 @@ local YourAddon = {}
 
 kkAddon["name"] = "yourFirstAddon"
 kkAddon["version"] = 1.0"
-kkAddon["author"] = "uwu-darkdoom"
+kkAddon["author"] = "darkdoom"
 kkAddon["command"] = "yfa"
 
 --at the very bottom of your main script file
