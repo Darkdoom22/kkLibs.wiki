@@ -1,3 +1,8 @@
+# Addons
+
+### Basic Structure
+
+```lua
 local addon = {}
 addon.name = "yourFirstAddon"
 addon.version = "1.0"
@@ -8,3 +13,4 @@ addon.command = "yfa"
 print('Welcome to KanoKlient!')
 
 return addon
+```
