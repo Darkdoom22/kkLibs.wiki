@@ -2,6 +2,8 @@
 
 ### Basic Structure
 
+This may be subject to change in the neat future.
+
 ```lua
 
 local kkAddon = {}
