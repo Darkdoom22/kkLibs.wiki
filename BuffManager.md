@@ -13,4 +13,4 @@ Returns true if your local actor has that buff, or false if not.
 
 # GetClientBuffs()
 
-Returns a std::vector of ClientBuff entries.
+Returns a std::vector of [ClientBuff](https://github.com/Darkdoom22/kkLibs/wiki/ClientBuff) entries.
