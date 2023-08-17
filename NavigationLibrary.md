@@ -24,4 +24,9 @@ Attempts to move your actor to the next waypoint in the current state's waypoint
 
 # Navigation:DrawWaypointsWS()
 
-Will draw the current path as a series of lines with text for each waypoint in world space.  Call from your addon's render loop only.
+Will draw the current path as a series of lines with text for each waypoint in world space.  Call from your addon's render loop only. 
+```lua
+kkAddon["present"] = function()
+   Navigation:DrawWaypointsWS()
+end
+```
