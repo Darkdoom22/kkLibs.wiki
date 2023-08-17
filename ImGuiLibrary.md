@@ -43,9 +43,9 @@ ImGui["Enums"]["WindowFlags"] = {
 ```
 
 # Functions
-(<x> = optional)
+([arg] = optional)
 
-### ImGui:Begin(name, <open> = true, <flags> = self.Enums.WindowFlags.None)
+### ImGui:Begin(name, [open] = true, [flags] = self.Enums.WindowFlags.None)
 
 Tells ImGui to start a new window with `name`, optionally tells ImGui whether this window should be open and what special flags should be applied to it.
 
@@ -55,7 +55,7 @@ Returns `true` if the window is open, `false` otherwise.
 
 Should accompany any call of ImGui:Begin to denote the end of that window.
 
-### ImGui:SetNextWindowPos(x, y, <cond> = self.Enums.Condition.None, <worldSpace> = false, <z> = nil)
+### ImGui:SetNextWindowPos(x, y, [cond] = self.Enums.Condition.None, [worldSpace] = false, [z] = nil)
 
 Tells ImGui to set the position of the next created window to `x, y`.  Optionally, you may set the Condition for when to set this window's position.  Optionally, you may request to position this window in World Space by passing `worldSpace` = `true`, and 3 dimensional world coordinates -- pass x and y for the first two arguments, and z for the optional last argument. Otherwise, the window will be positioned in Screen Space where x and y are screen coordinates.
 
@@ -71,7 +71,7 @@ Tells ImGui to set the alpha (transparency) value for the next window.
 
 Tells ImGui to draw a separator line on the current window.
 
-### ImGui:SameLine(<offsetFromStart> = 0, <spacing> = 1)
+### ImGui:SameLine([offsetFromStart] = 0, [spacing] = 1)
 
 Tells ImGui to draw the next item on the same line.  Optionally, how far from the start of the line the next item should be offset.  Optionally, the spacing to use.
 
@@ -87,11 +87,11 @@ Tells ImGui to draw the next item on the same line.  Optionally, how far from th
 
 Tells ImGui to create a dummy element with `width, height` dimensions.
 
-### ImGui:Indent(<by> = 0)
+### ImGui:Indent([by] = 0)
 
 Tells ImGui to indent the next item by `by`.
 
-### ImGui:UnIndent(<by> = 0)
+### ImGui:UnIndent([by] = 0)
 
 Tells ImGui to unindent the next item by `by`.
 
@@ -131,7 +131,7 @@ Tells ImGui to draw text with wrapping.
 
 Tells ImGui to draw bulleted text.
 
-### ImGui:Button(text, <width> = 0, <height> = 0, <size> = 0)
+### ImGui:Button(text, [width] = 0, [height] = 0, [size] = 0)
 
 Tells ImGui to draw a button with `text`.  Optionally, you may set the dimensions of the button.
 
@@ -161,7 +161,7 @@ Tells ImGui to draw a Radio Button with `label`, where `active` is the current a
 
 Returns `true` if the button is activated, `false` otherwise.
 
-### ImGui:ProcessBar(fraction, <width> = 0, <height> = 0)
+### ImGui:ProgressBar(fraction, [width] = 0, [height] = 0)
 
 Tells ImGui to draw a Progress Bar with the progress set to `fraction`.  Optionally, you may set the dimensions of the bar.
 
