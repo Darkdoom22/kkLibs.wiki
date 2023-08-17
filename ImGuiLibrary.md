@@ -43,7 +43,7 @@ ImGui["Enums"]["WindowFlags"] = {
 ```
 
 # Functions
-(<arg> = optional)
+(<x> = optional)
 
 ### ImGui:Begin(name, <open> = true, <flags> = self.Enums.WindowFlags.None)
 
