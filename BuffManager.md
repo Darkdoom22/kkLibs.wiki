@@ -6,3 +6,11 @@
 bool HasBuff(int16_t buffId);
 std::vector<ClientBuff> GetClientBuffs();
 ```
+
+# BuffManager:HasBuff(buffId)
+
+Returns true if your local actor has that buff, or false if not.
+
+# GetClientBuffs()
+
+Returns a std::vector of ClientBuff entries.
