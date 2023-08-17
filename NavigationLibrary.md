@@ -16,7 +16,7 @@ Loads a mesh for the current zone if necessary.  Maintains a state of last and c
 local findPath = DebugInfo["Nav"]:FindPath(closestMob:Position())
 ```
 
-Attempts to find a path to the target location, returns the length of the waypoints found.  Maintains a state of the last recalculation time and will update the internal path state accordingly, so you can simply call in your render/automation loop.
+Attempts to find a path to the target location, returns the length of the waypoints found.  Maintains a state of the last recalculation time and will update the internal path state accordingly when appropriate, so you can simply call in your render/automation loop.
 
 # Navigation:MoveToBestWaypoint()
 
