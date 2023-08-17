@@ -11,7 +11,7 @@ local kkAddon = {}
 local YourAddon = {}
 
 kkAddon["name"] = "yourFirstAddon"
-kkAddon["version"] = 1.0"
+kkAddon["version"] = "1.0"
 kkAddon["author"] = "darkdoom"
 kkAddon["command"] = "yfa"
 
