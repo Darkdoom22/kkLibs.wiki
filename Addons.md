@@ -15,11 +15,10 @@ kkAddon["version"] = "1.0"
 kkAddon["author"] = "darkdoom"
 kkAddon["command"] = "yfa"
 
---at the very bottom of your main script file
-
 function YourAddon:Add(num1, num2)
   return num1 + num2
 end
 
+--at the very bottom of your main script file
 return kkAddon
 ```
